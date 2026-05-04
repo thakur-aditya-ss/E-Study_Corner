@@ -1,0 +1,3 @@
+CRITICAL - 2022-09-03 00:32:30 --> Cannot redeclare App\Controllers\student::myprofile()
+in APPPATH\Controllers\student.php on line 83.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

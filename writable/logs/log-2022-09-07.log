@@ -1,0 +1,630 @@
+CRITICAL - 2022-09-07 04:03:23 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:03:30 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:04:36 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:04:38 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:04:41 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:04:42 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:05:07 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:05:08 --> syntax error, unexpected token "{", expecting "("
+in APPPATH\Controllers\admin.php on line 58.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:09:33 --> syntax error, unexpected variable "$routes"
+in APPPATH\Config\Routes.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(406): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 2 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:10:38 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:21:24 --> Invalid file: admin/events.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/events.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/events', [], true)
+ 3 APPPATH\Controllers\admin.php(82): view('admin/events')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->events()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:21:29 --> Invalid file: admin/events.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/events.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/events', [], true)
+ 3 APPPATH\Controllers\admin.php(82): view('admin/events')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->events()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:26:40 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:26:46 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:29:31 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:31:14 --> Invalid file: admin/sendsms.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/sendsms.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/sendsms', [], true)
+ 3 APPPATH\Controllers\admin.php(124): view('admin/sendsms')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->sendsms()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:31:20 --> Invalid file: admin/sendsms.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/sendsms.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/sendsms', [], true)
+ 3 APPPATH\Controllers\admin.php(124): view('admin/sendsms')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->sendsms()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:35:08 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:35:12 --> Invalid file: admin/sendsms.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/sendsms.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/sendsms', [], true)
+ 3 APPPATH\Controllers\admin.php(124): view('admin/sendsms')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->sendsms()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:57:40 --> syntax error, unexpected identifier "feedbacks", expecting "("
+in APPPATH\Controllers\admin.php on line 139.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 04:58:29 --> Cannot redeclare App\Controllers\admin::viewfeedbacks()
+in APPPATH\Controllers\admin.php on line 139.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2022-09-07 04:58:31 --> Cannot redeclare App\Controllers\admin::viewfeedbacks()
+in APPPATH\Controllers\admin.php on line 139.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2022-09-07 04:58:34 --> Cannot redeclare App\Controllers\admin::viewfeedbacks()
+in APPPATH\Controllers\admin.php on line 139.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2022-09-07 04:58:35 --> Cannot redeclare App\Controllers\admin::viewfeedbacks()
+in APPPATH\Controllers\admin.php on line 139.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2022-09-07 04:58:40 --> Cannot redeclare App\Controllers\admin::viewfeedbacks()
+in APPPATH\Controllers\admin.php on line 139.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2022-09-07 04:59:44 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:02:03 --> Invalid file: admin/changepass.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/changepass.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/changepass', [], true)
+ 3 APPPATH\Controllers\admin.php(60): view('admin/changepass')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->changepass()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:20:11 --> Invalid file: admin/changepass.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/changepass.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/changepass', [], true)
+ 3 APPPATH\Controllers\admin.php(60): view('admin/changepass')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->changepass()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:20:13 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:22:19 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:25:12 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:25:14 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:27:13 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:27:14 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:29:27 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:31:33 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:31:45 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:32:06 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:32:15 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:37:59 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:38:03 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:38:33 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:40:03 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 05:47:13 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 08:51:46 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 08:52:06 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 08:57:03 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:13:09 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:13:09 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:28:04 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:30:22 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:53:25 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:53:32 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 09:53:44 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:48:54 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:51:05 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:52:02 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(67): view('admin/viewenquery')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:52:04 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(67): view('admin/viewenquery')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:52:23 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(67): view('admin/viewenquery')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:52:24 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(67): view('admin/viewenquery')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:54:01 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:54:14 --> Invalid file: admin/viewenquery.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/viewenquery.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquery', [], true)
+ 3 APPPATH\Controllers\admin.php(69): view('admin/viewenquery', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:56:32 --> Undefined constant "res"
+in APPPATH\Views\admin\viewenquiry.php on line 14.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquiry', [], true)
+ 4 APPPATH\Controllers\admin.php(69): view('admin/viewenquiry', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 10:56:57 --> Undefined array key "mobno"
+in APPPATH\Views\admin\viewenquiry.php on line 17.
+ 1 APPPATH\Views\admin\viewenquiry.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "mobno"', 'APPPATH\\Views\\admin\\viewenquiry.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\viewenquiry.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewenquiry', [], true)
+ 5 APPPATH\Controllers\admin.php(69): view('admin/viewenquiry', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewenquiry()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 11:10:52 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 11:13:27 --> Attempt to read property "request" on null
+in APPPATH\Controllers\admin.php on line 32.
+ 1 APPPATH\Controllers\admin.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "request" on null', 'APPPATH\\Controllers\\admin.php', 32)
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->savestudymaterial()
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 11:14:11 --> Undefined constant "App\Controllers\request"
+in APPPATH\Controllers\admin.php on line 32.
+ 1 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->savestudymaterial()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 11:16:23 --> Call to a member function query() on null
+in APPPATH\Models\MaterialModel.php on line 23.
+ 1 APPPATH\Controllers\admin.php(47): App\Models\MaterialModel->savematerial()
+ 2 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->savestudymaterial()
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 11:24:41 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 11:24:41 --> Invalid file: admin/download.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/download.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/download', [], true)
+ 3 APPPATH\Controllers\admin.php(20): view('admin/download')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->download()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 13:15:59 --> Invalid file: admin/changepass.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/changepass.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/changepass', [], true)
+ 3 APPPATH\Controllers\admin.php(60): view('admin/changepass')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->changepass()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 13:30:43 --> Undefined variable $res
+in APPPATH\Views\admin\viewfeedbacks.php on line 14.
+ 1 APPPATH\Views\admin\viewfeedbacks.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\admin\\viewfeedbacks.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\viewfeedbacks.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('admin/viewfeedbacks', [], true)
+ 5 APPPATH\Controllers\admin.php(106): view('admin/viewfeedbacks')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->viewfeedbacks()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 14:24:33 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 872.
+ 1 SYSTEMPATH\Model.php(586): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(763): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\admin.php(141): CodeIgniter\Model->__call('showAllAssignment', [])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-07 14:24:36 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 872.
+ 1 SYSTEMPATH\Model.php(586): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(763): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\admin.php(141): CodeIgniter\Model->__call('showAllAssignment', [])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->assignment()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

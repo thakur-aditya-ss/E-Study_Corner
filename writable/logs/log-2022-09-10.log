@@ -1,0 +1,305 @@
+CRITICAL - 2022-09-10 09:09:15 --> file_get_contents(): SSL: An existing connection was forcibly closed by the remote host
+in APPPATH\Controllers\General.php on line 110.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_contents(): SSL: An existing connection was forcibly closed by the remote host', 'APPPATH\\Controllers\\General.php', 110)
+ 2 APPPATH\Controllers\General.php(110): file_get_contents('https://www.google.com/recaptcha/api/siteverify?secret=6LdELbEhAAAAAJk340RD92obAQCE5TXwssZZprXk&response=')
+ 3 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->saveragistration()
+ 4 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 10:47:34 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(49): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 10:53:01 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(49): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 11:02:01 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(96): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 11:09:12 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(96): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 11:12:10 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(96): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 11:12:12 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(96): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 11:12:20 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(49): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 11:12:41 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 196.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(96): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 12:11:59 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 197.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(96): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 12:15:01 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 197.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(49): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 12:15:34 --> syntax error, unexpected identifier "cmd"
+in APPPATH\Models\StudentModel.php on line 197.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Models\\StudentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\StudentModel')
+ 3 APPPATH\Controllers\General.php(49): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\StudentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 12:16:38 --> mysqli_sql_exception: Unknown column 'issued' in 'field list' in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(292): mysqli->query('insert into for...', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into for...')
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into for...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into for...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-09-10 12:16:38 --> Unknown column 'issued' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'5951\',\'0\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'5951\',\'0\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'5951\',\'0\')')
+ 4 APPPATH\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'5951\',\'0\')')
+ 5 APPPATH\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghrajpoot8960@gmail.com')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 12:22:25 --> mysqli_sql_exception: Unknown column 'issued' in 'field list' in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(292): mysqli->query('insert into for...', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into for...')
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into for...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into for...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-09-10 12:22:25 --> Unknown column 'issued' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1115\',\'0\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1115\',\'0\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1115\',\'0\')')
+ 4 APPPATH\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1115\',\'0\')')
+ 5 APPPATH\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghrajpoot8960@gmail.com')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 12:22:36 --> mysqli_sql_exception: Unknown column 'issued' in 'field list' in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(292): mysqli->query('insert into for...', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into for...')
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into for...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into for...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-09-10 12:22:36 --> Unknown column 'issued' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1283\',\'0\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1283\',\'0\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1283\',\'0\')')
+ 4 APPPATH\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'1283\',\'0\')')
+ 5 APPPATH\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghrajpoot8960@gmail.com')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 12:22:36 --> mysqli_sql_exception: Unknown column 'issued' in 'field list' in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(292): mysqli->query('insert into for...', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into for...')
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into for...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into for...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-09-10 12:22:36 --> Unknown column 'issued' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'7268\',\'0\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'7268\',\'0\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'7268\',\'0\')')
+ 4 APPPATH\Models\StudentModel.php(168): CodeIgniter\Database\BaseConnection->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'7268\',\'0\')')
+ 5 APPPATH\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghrajpoot8960@gmail.com')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 13:11:18 --> mysqli_sql_exception: Unknown column 'issued' in 'field list' in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(292): mysqli->query('insert into for...', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into for...')
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into for...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(206): CodeIgniter\Database\BaseConnection->query('insert into for...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-09-10 13:11:18 --> Unknown column 'issued' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'4762\',\'0\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'4762\',\'0\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'4762\',\'0\')')
+ 4 APPPATH\Models\StudentModel.php(206): CodeIgniter\Database\BaseConnection->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'4762\',\'0\')')
+ 5 APPPATH\Controllers\General.php(97): App\Models\StudentModel->verifyemail('drishtisinghrajpoot8960@gmail.com')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 23:15:33 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 872.
+ 1 SYSTEMPATH\Model.php(586): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(763): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\General.php(13): CodeIgniter\Model->__call('getallnotification', [])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->index()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 23:16:46 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 872.
+ 1 SYSTEMPATH\Model.php(586): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(763): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\General.php(13): CodeIgniter\Model->__call('getallnotification', [])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->index()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-10 23:16:48 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 872.
+ 1 SYSTEMPATH\Model.php(586): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(763): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\General.php(13): CodeIgniter\Model->__call('getallnotification', [])
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->index()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 23:20:26 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo for smtp.googlemail.com failed: No such host is known.  in C:\xampp\htdocs\EstudyCorner\system\Email\Email.php:1850
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', 'C:\\xampp\\htdocs...', 1850)
+#1 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1850): fsockopen('tls://smtp.goog...', 465, NULL, NULL, 60)
+#2 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1764): CodeIgniter\Email\Email->SMTPConnect()
+#3 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1654): CodeIgniter\Email\Email->sendWithSmtp()
+#4 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1552): CodeIgniter\Email\Email->spoolEmail()
+#5 C:\xampp\htdocs\EstudyCorner\app\Models\EmailSender.php(14): CodeIgniter\Email\Email->send()
+#6 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(204): App\Models\EmailSender->sendemail('drishtisinghraj...', 'OTP from E-Stud...', 'Hi Drishti Sing...')
+#7 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(101): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#8 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#9 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#10 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2022-09-10 23:20:26 --> mysqli_sql_exception: Unknown column 'issued' in 'field list' in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(292): mysqli->query('insert into for...', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into for...')
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into for...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(206): CodeIgniter\Database\BaseConnection->query('insert into for...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(101): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-09-10 23:20:26 --> Unknown column 'issued' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'3951\',\'0\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'3951\',\'0\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'3951\',\'0\')')
+ 4 APPPATH\Models\StudentModel.php(206): CodeIgniter\Database\BaseConnection->query('insert into forgetpassword(userid,code,issued) values(\'drishtisinghrajpoot8960@gmail.com\',\'3951\',\'0\')')
+ 5 APPPATH\Controllers\General.php(101): App\Models\StudentModel->verifyemail('drishtisinghrajpoot8960@gmail.com')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-10 23:25:47 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): SSL: The operation completed successfully in C:\xampp\htdocs\EstudyCorner\system\Email\Email.php:1850
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): SS...', 'C:\\xampp\\htdocs...', 1850)
+#1 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1850): fsockopen('tls://smtp.goog...', 465, NULL, NULL, 60)
+#2 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1764): CodeIgniter\Email\Email->SMTPConnect()
+#3 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1654): CodeIgniter\Email\Email->sendWithSmtp()
+#4 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1552): CodeIgniter\Email\Email->spoolEmail()
+#5 C:\xampp\htdocs\EstudyCorner\app\Models\EmailSender.php(14): CodeIgniter\Email\Email->send()
+#6 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(204): App\Models\EmailSender->sendemail('drishtisinghraj...', 'OTP from E-Stud...', 'Hi Drishti Sing...')
+#7 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(101): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#8 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#9 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#10 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2022-09-10 23:39:17 --> Cannot redeclare App\Controllers\admin::logout()
+in APPPATH\Controllers\admin.php on line 244.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

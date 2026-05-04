@@ -1,0 +1,36 @@
+ERROR - 2022-09-11 00:49:43 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo for smtp.googlemail.com failed: No such host is known.  in C:\xampp\htdocs\EstudyCorner\system\Email\Email.php:1850
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', 'C:\\xampp\\htdocs...', 1850)
+#1 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1850): fsockopen('tls://smtp.goog...', 465, NULL, NULL, 60)
+#2 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1764): CodeIgniter\Email\Email->SMTPConnect()
+#3 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1654): CodeIgniter\Email\Email->sendWithSmtp()
+#4 C:\xampp\htdocs\EstudyCorner\system\Email\Email.php(1552): CodeIgniter\Email\Email->spoolEmail()
+#5 C:\xampp\htdocs\EstudyCorner\app\Models\EmailSender.php(14): CodeIgniter\Email\Email->send()
+#6 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(204): App\Models\EmailSender->sendemail('drishtisinghraj...', 'OTP from E-Stud...', 'Hi Drishti Sing...')
+#7 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(108): App\Models\StudentModel->verifyemail('drishtisinghraj...')
+#8 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->verifyemail()
+#9 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#10 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2022-09-11 00:57:27 --> Undefined constant "dashboard"
+in APPPATH\Views\student\dashboard.php on line 6.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/dashboard', [], true)
+ 4 APPPATH\Controllers\student.php(40): view('student/dashboard')
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-11 14:00:44 --> Attempt to read property "course" on null
+in APPPATH\Views\student\myprofile.php on line 3.
+ 1 APPPATH\Views\student\myprofile.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "course" on null', 'APPPATH\\Views\\student\\myprofile.php', 3)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\myprofile.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/myprofile', [], true)
+ 5 APPPATH\Controllers\student.php(103): view('student/myprofile', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->myprofile()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

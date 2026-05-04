@@ -1,0 +1,19 @@
+<!-- <div class="row" style="background-color:pink;">
+<div class="col-sm-1"></div>
+<div class="col-sm-10">
+<h2 class="text-center">Study Material<h2>
+<table border="1" width="100%">
+<tr>
+<th>Sno</th><th>MaterialId</th>
+<th>Title</th><th>Description</th>
+<th>FileName</th><th>Upload_dt</th>
+<th>Subject</th>
+</tr>
+<?php
+$x=1;
+foreach($res as $r)
+{
+	echo "<tr><td>$x</td><td>".$r["materialid"]."</td><td>".$r["title"]."</td><td>".$r["description"]."</td><td><a href='".echo base_url('admin/downmaterial?fname='.$r["filename"])."'Download</a></td><td>".$r["upload_dt"]."</td></tr>";
+	$x++;
+}
+?>

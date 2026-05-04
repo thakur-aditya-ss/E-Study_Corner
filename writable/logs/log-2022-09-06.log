@@ -1,0 +1,135 @@
+ERROR - 2022-09-06 00:10:12 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:171
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(171): mysqli->real_connect('localhost', 'root', '', 'estudycorner_db', 3306, '', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from lo...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.co...', '1234', 'STUDENT')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->processlogin()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:215
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from lo...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.co...', '1234', 'STUDENT')
+#4 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->processlogin()
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-09-06 00:10:12 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 418.
+ 1 SYSTEMPATH\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from login where userid=\'ragini@gmail.com\' and utype=\'STUDENT\'')
+ 3 APPPATH\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.com', '1234', 'STUDENT')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-06 00:14:11 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:171
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(171): mysqli->real_connect('localhost', 'root', '', 'estudycorner_db', 3306, '', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from lo...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.co...', '1234', 'STUDENT')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->processlogin()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:215
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from lo...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.co...', '1234', 'STUDENT')
+#4 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->processlogin()
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-09-06 00:14:11 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 418.
+ 1 SYSTEMPATH\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from login where userid=\'ragini@gmail.com\' and utype=\'STUDENT\'')
+ 3 APPPATH\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.com', '1234', 'STUDENT')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2022-09-06 00:15:51 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:171
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php(171): mysqli->real_connect('localhost', 'root', '', 'estudycorner_db', 3306, '', 0)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from lo...')
+#4 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.co...', '1234', 'STUDENT')
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->processlogin()
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#7 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\EstudyCorner\system\Database\MySQLi\Connection.php:215
+Stack trace:
+#0 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\EstudyCorner\system\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\EstudyCorner\app\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from lo...')
+#3 C:\xampp\htdocs\EstudyCorner\app\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.co...', '1234', 'STUDENT')
+#4 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(904): App\Controllers\General->processlogin()
+#5 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+#6 C:\xampp\htdocs\EstudyCorner\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\EstudyCorner\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2022-09-06 00:15:51 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 418.
+ 1 SYSTEMPATH\Database\BaseConnection.php(588): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\StudentModel.php(54): CodeIgniter\Database\BaseConnection->query('select *from login where userid=\'ragini@gmail.com\' and utype=\'STUDENT\'')
+ 3 APPPATH\Controllers\General.php(49): App\Models\StudentModel->Validatelogin('ragini@gmail.com', '1234', 'STUDENT')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\General->processlogin()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\General))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-06 09:45:19 --> The framework needs the following extension(s) installed and loaded: intl.
+in SYSTEMPATH\CodeIgniter.php on line 219.
+ 1 SYSTEMPATH\CodeIgniter.php(219): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('intl')
+ 2 SYSTEMPATH\CodeIgniter.php(177): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH\index.php(55): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2022-09-06 22:39:17 --> Unclosed '{' on line 6
+in APPPATH\Controllers\admin.php on line 12.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\admin.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\admin')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\admin')
+ 4 SYSTEMPATH\CodeIgniter.php(854): class_exists('\\App\\Controllers\\admin', true)
+ 5 SYSTEMPATH\CodeIgniter.php(444): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-06 23:47:25 --> Undefined constant "admin"
+in APPPATH\Views\common\adminheader.php on line 50.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('common/adminheader', [], true)
+ 4 APPPATH\Controllers\admin.php(9): view('common/adminheader')
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

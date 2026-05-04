@@ -1,0 +1,50 @@
+CRITICAL - 2022-09-05 20:24:28 --> Undefined variable: row
+in APPPATH\Views\student\myprofile.php on line 18.
+ 1 APPPATH\Views\student\myprofile.php(18): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: row', 'APPPATH\\Views\\student\\myprofile.php', 18, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\myprofile.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/myprofile', [], true)
+ 5 APPPATH\Controllers\student.php(96): view('student/myprofile')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->myprofile()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-05 20:31:20 --> Undefined variable: row
+in APPPATH\Views\student\myprofile.php on line 3.
+ 1 APPPATH\Views\student\myprofile.php(3): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: row', 'APPPATH\\Views\\student\\myprofile.php', 3, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\myprofile.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/myprofile', [], true)
+ 5 APPPATH\Controllers\student.php(96): view('student/myprofile')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->myprofile()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-05 20:38:50 --> Undefined variable: row
+in APPPATH\Views\student\myprofile.php on line 3.
+ 1 APPPATH\Views\student\myprofile.php(3): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: row', 'APPPATH\\Views\\student\\myprofile.php', 3, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\myprofile.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/myprofile', [], true)
+ 5 APPPATH\Controllers\student.php(96): view('student/myprofile')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->myprofile()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-05 20:39:20 --> Undefined variable: row
+in APPPATH\Views\student\myprofile.php on line 3.
+ 1 APPPATH\Views\student\myprofile.php(3): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: row', 'APPPATH\\Views\\student\\myprofile.php', 3, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\myprofile.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/myprofile', [], true)
+ 5 APPPATH\Controllers\student.php(96): view('student/myprofile')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->myprofile()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-05 21:16:20 --> Call to a member function isValid() on null
+in APPPATH\Controllers\student.php on line 110.
+ 1 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->saveprofile()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

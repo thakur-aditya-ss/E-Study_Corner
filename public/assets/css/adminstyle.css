@@ -1,0 +1,29 @@
+.nav-item{
+    margin-top: 10px;
+}
+.nav-link{
+    color:#005e52;
+	font-size:18px;
+}
+
+.navbox{
+    margin: 25px;
+   min-height: 100px;
+   background-color:#30587c;
+   color:white;
+   padding:5% ;
+   text-align: center;
+   text-decoration: none;
+     box-shadow:4px 4px 8px black;
+   }
+   .navbox:hover{
+  
+    background-color:#117b8a;
+    color:white;
+    text-decoration: none;
+    }  
+#uploadbox{
+    min-height: 400px;
+    padding: 3px;
+    border-radius: 5px;
+}	

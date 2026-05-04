@@ -1,0 +1,278 @@
+CRITICAL - 2022-09-08 00:38:03 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:40:57 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:41:39 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:41:41 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:43:29 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:45:14 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:45:16 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:45:17 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:45:41 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:47:42 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:47:45 --> Invalid file: student/study.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('student/study.php')
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:48:11 --> syntax error, unexpected token "echo"
+in APPPATH\Views\student\study.php on line 16.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:48:54 --> syntax error, unexpected token "echo"
+in APPPATH\Views\student\study.php on line 16.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 00:49:58 --> syntax error, unexpected token "echo"
+in APPPATH\Views\student\study.php on line 16.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:30:15 --> syntax error, unexpected token "echo"
+in APPPATH\Views\student\study.php on line 16.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:31:03 --> syntax error, unexpected token "echo"
+in APPPATH\Views\student\study.php on line 16.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 3 APPPATH\Controllers\student.php(168): view('student/study')
+ 4 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:33:08 --> Undefined variable $res
+in APPPATH\Views\student\study.php on line 14.
+ 1 APPPATH\Views\student\study.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\student\\study.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\study.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 5 APPPATH\Controllers\student.php(168): view('student/study')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:35:19 --> Undefined variable $res
+in APPPATH\Views\student\study.php on line 14.
+ 1 APPPATH\Views\student\study.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\student\\study.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\study.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 5 APPPATH\Controllers\student.php(168): view('student/study')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:38:58 --> Undefined variable $res
+in APPPATH\Views\student\study.php on line 14.
+ 1 APPPATH\Views\student\study.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\student\\study.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\study.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 5 APPPATH\Controllers\student.php(168): view('student/study')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:38:59 --> Undefined variable $res
+in APPPATH\Views\student\study.php on line 14.
+ 1 APPPATH\Views\student\study.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\student\\study.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\study.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 5 APPPATH\Controllers\student.php(168): view('student/study')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:41:07 --> Undefined variable $res
+in APPPATH\Views\student\study.php on line 14.
+ 1 APPPATH\Views\student\study.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\student\\study.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\study.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 5 APPPATH\Controllers\student.php(168): view('student/study')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 01:42:28 --> Undefined variable $res
+in APPPATH\Views\student\study.php on line 14.
+ 1 APPPATH\Views\student\study.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $res', 'APPPATH\\Views\\student\\study.php', 14)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\student\\study.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1137): CodeIgniter\View\View->render('student/study', [], true)
+ 5 APPPATH\Controllers\student.php(168): view('student/study')
+ 6 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->study()
+ 7 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 04:02:05 --> Class "App\Controllers\notificationModel" not found
+in APPPATH\Controllers\admin.php on line 87.
+ 1 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->savenotification()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 09:56:14 --> File not found: ./public/material/
+in SYSTEMPATH\Files\File.php on line 46.
+ 1 SYSTEMPATH\Files\File.php(46): CodeIgniter\Files\Exceptions\FileNotFoundException::forFileNotFound('FCPATH\\public\\material')
+ 2 SYSTEMPATH\HTTP\DownloadResponse.php(97): CodeIgniter\Files\File->__construct('FCPATH\\public\\material', true)
+ 3 SYSTEMPATH\HTTP\ResponseTrait.php(781): CodeIgniter\HTTP\DownloadResponse->setFilePath('FCPATH\\public\\material')
+ 4 APPPATH\Controllers\student.php(191): CodeIgniter\HTTP\Response->download('C:\\xampp\\htdocs\\EstudyCorner', null)
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->downmaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 10:01:43 --> Undefined constant "App\Controllers\finelName"
+in APPPATH\Controllers\admin.php on line 48.
+ 1 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->savestudymaterial()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 10:03:00 --> Undefined constant "App\Controllers\finelName"
+in APPPATH\Controllers\admin.php on line 48.
+ 1 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\admin->savestudymaterial()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\admin))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 10:13:47 --> File not found: ./public/material/$this->filename
+in SYSTEMPATH\Files\File.php on line 46.
+ 1 SYSTEMPATH\Files\File.php(46): CodeIgniter\Files\Exceptions\FileNotFoundException::forFileNotFound('./public/material/$this->filename')
+ 2 SYSTEMPATH\HTTP\DownloadResponse.php(97): CodeIgniter\Files\File->__construct('./public/material/$this->filename', true)
+ 3 SYSTEMPATH\HTTP\ResponseTrait.php(781): CodeIgniter\HTTP\DownloadResponse->setFilePath('./public/material/$this->filename')
+ 4 APPPATH\Controllers\student.php(191): CodeIgniter\HTTP\Response->download('$this->filename', null)
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->downmaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 10:13:55 --> File not found: ./public/material/
+in SYSTEMPATH\Files\File.php on line 46.
+ 1 SYSTEMPATH\Files\File.php(46): CodeIgniter\Files\Exceptions\FileNotFoundException::forFileNotFound('FCPATH\\public\\material')
+ 2 SYSTEMPATH\HTTP\DownloadResponse.php(97): CodeIgniter\Files\File->__construct('FCPATH\\public\\material', true)
+ 3 SYSTEMPATH\HTTP\ResponseTrait.php(781): CodeIgniter\HTTP\DownloadResponse->setFilePath('FCPATH\\public\\material')
+ 4 APPPATH\Controllers\student.php(191): CodeIgniter\HTTP\Response->download('C:\\xampp\\htdocs\\EstudyCorner', null)
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->downmaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 10:14:05 --> File not found: ./public/material/
+in SYSTEMPATH\Files\File.php on line 46.
+ 1 SYSTEMPATH\Files\File.php(46): CodeIgniter\Files\Exceptions\FileNotFoundException::forFileNotFound('FCPATH\\public\\material')
+ 2 SYSTEMPATH\HTTP\DownloadResponse.php(97): CodeIgniter\Files\File->__construct('FCPATH\\public\\material', true)
+ 3 SYSTEMPATH\HTTP\ResponseTrait.php(781): CodeIgniter\HTTP\DownloadResponse->setFilePath('FCPATH\\public\\material')
+ 4 APPPATH\Controllers\student.php(191): CodeIgniter\HTTP\Response->download('C:\\xampp\\htdocs\\EstudyCorner', null)
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->downmaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2022-09-08 10:30:25 --> File not found: ./public/material/
+in SYSTEMPATH\Files\File.php on line 46.
+ 1 SYSTEMPATH\Files\File.php(46): CodeIgniter\Files\Exceptions\FileNotFoundException::forFileNotFound('FCPATH\\public\\material')
+ 2 SYSTEMPATH\HTTP\DownloadResponse.php(97): CodeIgniter\Files\File->__construct('FCPATH\\public\\material', true)
+ 3 SYSTEMPATH\HTTP\ResponseTrait.php(781): CodeIgniter\HTTP\DownloadResponse->setFilePath('FCPATH\\public\\material')
+ 4 APPPATH\Controllers\student.php(191): CodeIgniter\HTTP\Response->download('C:\\xampp\\htdocs\\EstudyCorner', null)
+ 5 SYSTEMPATH\CodeIgniter.php(904): App\Controllers\student->downmaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\student))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
